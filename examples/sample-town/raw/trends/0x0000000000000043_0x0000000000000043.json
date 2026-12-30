@@ -1,0 +1,43 @@
+{
+ "feature_id": "0x0000000000000043:0x0000000000000043",
+ "observed_at_ms": 1797359926369,
+ "sample_size": 60,
+ "months": [
+  {
+   "month": "2026-11",
+   "review_count": 1,
+   "average_rating": 1,
+   "owner_responses": 1
+  },
+  {
+   "month": "2026-10",
+   "review_count": 1,
+   "average_rating": 5,
+   "owner_responses": 1
+  },
+  {
+   "month": "2026-09",
+   "review_count": 2,
+   "average_rating": 5,
+   "owner_responses": 2
+  },
+  {
+   "month": "2026-03",
+   "review_count": 1,
+   "average_rating": 5,
+   "owner_responses": 1
+  },
+  {
+   "month": "2026-02",
+   "review_count": 1,
+   "average_rating": 5,
+   "owner_responses": 1
+  }
+ ],
+ "summary": {
+  "owner_response_rate": 0.45,
+  "owner_responses": 27,
+  "sample_average_rating": 4.0,
+  "sample_size": 60
+ }
+}

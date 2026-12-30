@@ -1,0 +1,9 @@
+{
+ "status": 200,
+ "links": [
+  "https://example.com/why-choose-us/",
+  "https://example.com/special-offers/",
+  "https://example.com/financing/",
+  "https://example.com/contact-us/"
+ ]
+}

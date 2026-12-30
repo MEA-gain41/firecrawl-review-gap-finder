@@ -1,0 +1,141 @@
+{
+ "query": "plumber Sample Town OH",
+ "observed_at_ms": 1797359914517,
+ "count": 8,
+ "has_more": false,
+ "results": [
+  {
+   "name": "Plumbing Co A",
+   "feature_id": "0x0000000000000041:0x0000000000000041",
+   "address": "100 Main St, Sample Town, OH 00000",
+   "categories": [
+    "Plumber",
+    "Air conditioning repair service",
+    "Furnace repair service",
+    "Heating contractor",
+    "Air conditioning contractor"
+   ],
+   "rating": 4.4,
+   "review_count": 59,
+   "website": "https://example.com/a",
+   "phone": "(555) 010-0001",
+   "business_status": "operational",
+   "maps_url": "https://maps.firecrawl.dev/place/0x0000000000000041%3A0x0000000000000041"
+  },
+  {
+   "name": "Plumbing Co B",
+   "feature_id": "0x0000000000000042:0x0000000000000042",
+   "address": "200 Main St, Sample Town, OH 00000",
+   "categories": [
+    "Plumber",
+    "Air conditioning repair service",
+    "Air duct cleaning service",
+    "Drainage service",
+    "Electrical installation service",
+    "Heating contractor",
+    "HVAC contractor"
+   ],
+   "rating": 4.7,
+   "review_count": 409,
+   "website": "https://example.com/b",
+   "phone": "(555) 010-0002",
+   "business_status": "operational",
+   "maps_url": "https://maps.firecrawl.dev/place/0x0000000000000042%3A0x0000000000000042"
+  },
+  {
+   "name": "Plumbing Co C",
+   "feature_id": "0x0000000000000043:0x0000000000000043",
+   "address": "300 Main St, Sample Town, OH 00000",
+   "categories": [
+    "Plumber",
+    "HVAC contractor"
+   ],
+   "rating": 4.1,
+   "review_count": 74,
+   "website": "https://example.com/c",
+   "phone": "(555) 010-0003",
+   "business_status": "operational",
+   "maps_url": "https://maps.firecrawl.dev/place/0x0000000000000043%3A0x0000000000000043"
+  },
+  {
+   "name": "Plumbing Co D",
+   "feature_id": "0x0000000000000044:0x0000000000000044",
+   "address": "400 Main St, Sample Town, OH 00000",
+   "categories": [
+    "Plumber",
+    "Air conditioning contractor",
+    "Heating contractor",
+    "HVAC contractor"
+   ],
+   "rating": 4.9,
+   "review_count": 127,
+   "website": "https://example.com/d",
+   "phone": "(555) 010-0004",
+   "business_status": "operational",
+   "maps_url": "https://maps.firecrawl.dev/place/0x0000000000000044%3A0x0000000000000044"
+  },
+  {
+   "name": "Plumbing Co E",
+   "feature_id": "0x0000000000000045:0x0000000000000045",
+   "address": "500 Main St, Sample Town, OH 00000",
+   "categories": [
+    "Plumber",
+    "Air conditioning repair service",
+    "Furnace repair service",
+    "Heating contractor"
+   ],
+   "rating": 5,
+   "review_count": 147,
+   "website": "https://example.com/e",
+   "phone": "(555) 010-0005",
+   "business_status": "operational",
+   "maps_url": "https://maps.firecrawl.dev/place/0x0000000000000045%3A0x0000000000000045"
+  },
+  {
+   "name": "Plumbing Co F",
+   "feature_id": "0x0000000000000046:0x0000000000000046",
+   "address": "600 Main St, Sample Town, OH 00000",
+   "categories": [
+    "Plumber",
+    "HVAC contractor"
+   ],
+   "rating": 5,
+   "review_count": 6,
+   "website": null,
+   "phone": "(555) 010-0006",
+   "business_status": "operational",
+   "maps_url": "https://maps.firecrawl.dev/place/0x0000000000000046%3A0x0000000000000046"
+  },
+  {
+   "name": "Plumbing Co G",
+   "feature_id": "0x0000000000000047:0x0000000000000047",
+   "address": "700 Main St, Sample Town, OH 00000",
+   "categories": [
+    "HVAC contractor"
+   ],
+   "rating": 4.5,
+   "review_count": 74,
+   "website": "https://example.com/g",
+   "phone": "(555) 010-0007",
+   "business_status": "operational",
+   "maps_url": "https://maps.firecrawl.dev/place/0x0000000000000047%3A0x0000000000000047"
+  },
+  {
+   "name": "Plumbing Supply H",
+   "feature_id": "0x0000000000000048:0x0000000000000048",
+   "address": "800 Main St, Sample Town, OH 00000",
+   "categories": [
+    "Plumbing supply store",
+    "Heating equipment supplier",
+    "Water works equipment supplier",
+    "Wholesaler"
+   ],
+   "rating": 4.4,
+   "review_count": 10,
+   "website": "https://example.com/h",
+   "phone": "(555) 010-0008",
+   "business_status": "operational",
+   "maps_url": "https://maps.firecrawl.dev/place/0x0000000000000048%3A0x0000000000000048"
+  }
+ ]
+}

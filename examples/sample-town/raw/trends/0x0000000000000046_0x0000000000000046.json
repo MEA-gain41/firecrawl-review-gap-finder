@@ -1,0 +1,31 @@
+{
+ "feature_id": "0x0000000000000046:0x0000000000000046",
+ "observed_at_ms": 1797359926369,
+ "sample_size": 6,
+ "months": [
+  {
+   "month": "2026-01",
+   "review_count": 1,
+   "average_rating": 5,
+   "owner_responses": 0
+  },
+  {
+   "month": "2025-10",
+   "review_count": 1,
+   "average_rating": 5,
+   "owner_responses": 0
+  },
+  {
+   "month": "2024-08",
+   "review_count": 1,
+   "average_rating": 5,
+   "owner_responses": 0
+  }
+ ],
+ "summary": {
+  "owner_response_rate": 0,
+  "owner_responses": 0,
+  "sample_average_rating": 5,
+  "sample_size": 6
+ }
+}
